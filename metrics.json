@@ -1,0 +1,303 @@
+{
+ "tensorflow_version": "2.22.1",
+ "seed": 42,
+ "rows": {
+  "total": 2827876,
+  "train": 1979513,
+  "validation": 424181,
+  "test": 424182
+ },
+ "class_counts": {
+  "Benign": 2271320,
+  "DoS": 251712,
+  "DDoS": 128025,
+  "Port Scan": 158804,
+  "Brute Force": 13832,
+  "Web Attack": 2180,
+  "Bot": 1956,
+  "Other attack": 47
+ },
+ "epochs_run": 30,
+ "parameters": 20456,
+ "results": {
+  "Majority class (always Benign)": {
+   "accuracy": 0.8031882540984766,
+   "macro_precision": 0.10039853176230958,
+   "macro_recall": 0.125,
+   "macro_f1": 0.11135668340131785,
+   "attack_precision": 0.0,
+   "attack_recall": 0.0,
+   "attack_f1": 0.0,
+   "per_class": {
+    "Benign": {
+     "precision": 0.8031882540984766,
+     "recall": 1.0,
+     "f1": 0.8908534672105428,
+     "support": 340698
+    },
+    "DoS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 37757
+    },
+    "DDoS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 19204
+    },
+    "Port Scan": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 23821
+    },
+    "Brute Force": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 2075
+    },
+    "Web Attack": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 327
+    },
+    "Bot": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 293
+    },
+    "Other attack": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 7
+    }
+   }
+  },
+  "Logistic regression": {
+   "accuracy": 0.9523506419414308,
+   "macro_precision": 0.5340080792597854,
+   "macro_recall": 0.7074961163438946,
+   "macro_f1": 0.5788801410870281,
+   "attack_precision": 0.8220492892726332,
+   "attack_recall": 0.970509319150975,
+   "attack_f1": 0.890131560877805,
+   "per_class": {
+    "Benign": {
+     "precision": 0.992439062591172,
+     "recall": 0.9485203904924596,
+     "f1": 0.9699828460542173,
+     "support": 340698
+    },
+    "DoS": {
+     "precision": 0.7697062384502644,
+     "recall": 0.959742564292714,
+     "f1": 0.854283558866519,
+     "support": 37757
+    },
+    "DDoS": {
+     "precision": 0.9568320191635892,
+     "recall": 0.9983857529681316,
+     "f1": 0.9771673207277917,
+     "support": 19204
+    },
+    "Port Scan": {
+     "precision": 0.9461439897493393,
+     "recall": 0.9919398849754418,
+     "f1": 0.9685008709908802,
+     "support": 23821
+    },
+    "Brute Force": {
+     "precision": 0.3746722600943891,
+     "recall": 0.6886746987951807,
+     "f1": 0.48531159789437933,
+     "support": 2075
+    },
+    "Web Attack": {
+     "precision": 0.1501632208922742,
+     "recall": 0.8440366972477065,
+     "f1": 0.25496535796766745,
+     "support": 327
+    },
+    "Bot": {
+     "precision": 0.0821078431372549,
+     "recall": 0.22866894197952217,
+     "f1": 0.12082957619477007,
+     "support": 293
+    },
+    "Other attack": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 7
+    }
+   }
+  },
+  "Dense neural network": {
+   "accuracy": 0.9956480944500238,
+   "macro_precision": 0.8136511575308427,
+   "macro_recall": 0.9590425094735142,
+   "macro_f1": 0.8639879882048985,
+   "attack_precision": 0.9790422323660216,
+   "attack_recall": 0.9993891044990657,
+   "attack_f1": 0.989111041297428,
+   "per_class": {
+    "Benign": {
+     "precision": 0.9998495411003561,
+     "recall": 0.9947578207092498,
+     "f1": 0.9972971819774858,
+     "support": 340698
+    },
+    "DoS": {
+     "precision": 0.9765515813447901,
+     "recall": 0.9993378711232355,
+     "f1": 0.9878133385692781,
+     "support": 37757
+    },
+    "DDoS": {
+     "precision": 0.9989592006661115,
+     "recall": 0.9995834201208081,
+     "f1": 0.9992712129099427,
+     "support": 19204
+    },
+    "Port Scan": {
+     "precision": 0.9932012513034411,
+     "recall": 0.9996221821082238,
+     "f1": 0.9964013724997908,
+     "support": 23821
+    },
+    "Brute Force": {
+     "precision": 0.9434564523483812,
+     "recall": 0.9971084337349397,
+     "f1": 0.9695407685098407,
+     "support": 2075
+    },
+    "Web Attack": {
+     "precision": 0.7666666666666667,
+     "recall": 0.9847094801223242,
+     "f1": 0.8621151271753681,
+     "support": 327
+    },
+    "Bot": {
+     "precision": 0.37597911227154046,
+     "recall": 0.9829351535836177,
+     "f1": 0.5439093484419264,
+     "support": 293
+    },
+    "Other attack": {
+     "precision": 0.45454545454545453,
+     "recall": 0.7142857142857143,
+     "f1": 0.5555555555555556,
+     "support": 7
+    }
+   }
+  }
+ },
+ "confusion_matrix": [
+  [
+   338912,
+   903,
+   20,
+   163,
+   122,
+   94,
+   478,
+   6
+  ],
+  [
+   23,
+   37732,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   8,
+   0,
+   19196,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   3,
+   0,
+   23812,
+   1,
+   3,
+   0,
+   0
+  ],
+  [
+   6,
+   0,
+   0,
+   0,
+   2069,
+   0,
+   0,
+   0
+  ],
+  [
+   5,
+   0,
+   0,
+   0,
+   0,
+   322,
+   0,
+   0
+  ],
+  [
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   288,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5
+  ]
+ ],
+ "failures": {
+  "wrong": 1846,
+  "missed_attacks": 51,
+  "false_alarms": 1786,
+  "missed_by_label": {
+   "DoS Hulk": 14,
+   "DDoS": 8,
+   "Bot": 5,
+   "DoS Slowhttptest": 4,
+   "SSH-Patator": 4,
+   "DoS slowloris": 3,
+   "FTP-Patator": 2,
+   "PortScan": 2,
+   "DoS GoldenEye": 2,
+   "Infiltration": 2,
+   "Web Attack - Brute Force": 2,
+   "Web Attack - XSS": 2,
+   "Web Attack - Sql Injection": 1
+  }
+ }
+}
